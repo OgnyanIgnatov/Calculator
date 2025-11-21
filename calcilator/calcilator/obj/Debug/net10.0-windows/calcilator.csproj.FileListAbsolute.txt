@@ -1,0 +1,16 @@
+C:\Users\ognqn\source\repos\calcilator\calcilator\bin\Debug\net10.0-windows\calcilator.exe
+C:\Users\ognqn\source\repos\calcilator\calcilator\bin\Debug\net10.0-windows\calcilator.deps.json
+C:\Users\ognqn\source\repos\calcilator\calcilator\bin\Debug\net10.0-windows\calcilator.runtimeconfig.json
+C:\Users\ognqn\source\repos\calcilator\calcilator\bin\Debug\net10.0-windows\calcilator.dll
+C:\Users\ognqn\source\repos\calcilator\calcilator\bin\Debug\net10.0-windows\calcilator.pdb
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.Form1.resources
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.csproj.GenerateResource.cache
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.AssemblyInfoInputs.cache
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.AssemblyInfo.cs
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.csproj.CoreCompileInputs.cache
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.dll
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\refint\calcilator.dll
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.pdb
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\calcilator.genruntimeconfig.cache
+C:\Users\ognqn\source\repos\calcilator\calcilator\obj\Debug\net10.0-windows\ref\calcilator.dll
